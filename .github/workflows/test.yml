@@ -28,6 +28,9 @@ jobs:
     - name: Update npm (for Node.js v22)
       if: matrix.node-version == '22.x'
       run: npm install --global npm@11
+    - name: npm install --legacy-peer-deps (for Node.js v18)
+      if: matrix.node-version == '18.x'
+      run: npm install --legacy-peer-deps
     - run: npm i
     - run: npm run lint
     - run: npm test
