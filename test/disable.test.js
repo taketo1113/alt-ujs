@@ -8,8 +8,7 @@ beforeEach(async () => {
   const form = document.createElement("form");
   form.action = "#";
   form.method = "post";
-  let formContent = "";
-  formContent = '<input id="id-input" type="text" value="test" />';
+  let formContent = '<input id="id-input" type="text" value="test" />';
   formContent += '<input id="id-submit" type="submit" />';
   form.innerHTML = formContent;
   document.body.appendChild(form);
